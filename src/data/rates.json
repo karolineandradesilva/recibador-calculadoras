@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T02:24:57.394Z",
+ "updatedAt": "2026-12-14T00:51:26.196Z",
  "latest": {
   "selic": {
    "label": "Meta Selic (% a.a.)",
@@ -13,8 +13,8 @@
   },
   "tr": {
    "label": "TR mensal (%)",
-   "value": 0.1689,
-   "date": "2026-12-09"
+   "value": 0.144,
+   "date": "2026-12-10"
   },
   "savings": {
    "label": "Rendimento mensal da poupança (%)",
