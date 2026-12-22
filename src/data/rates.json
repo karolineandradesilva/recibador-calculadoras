@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T18:54:15.895Z",
+ "updatedAt": "2026-12-22T16:42:05.522Z",
  "latest": {
   "selic": {
    "label": "Meta Selic (% a.a.)",
@@ -9,7 +9,7 @@
   "cdi": {
    "label": "CDI anualizado base 252 (% a.a.)",
    "value": 13.65,
-   "date": "2026-12-18"
+   "date": "2026-12-21"
   },
   "tr": {
    "label": "TR mensal (%)",
@@ -23,13 +23,13 @@
   },
   "usd": {
    "label": "Dólar comercial PTAX — venda (R$)",
-   "value": 5.6759,
-   "date": "2026-12-21"
+   "value": 5.6635,
+   "date": "2026-12-22"
   },
   "eur": {
    "label": "Euro PTAX — venda (R$)",
-   "value": 6.0795,
-   "date": "2026-12-21"
+   "value": 6.0622,
+   "date": "2026-12-22"
   }
  }
 }
