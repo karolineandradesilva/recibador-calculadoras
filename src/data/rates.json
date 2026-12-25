@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T16:26:46.518Z",
+ "updatedAt": "2026-12-25T16:31:30.317Z",
  "latest": {
   "selic": {
    "label": "Meta Selic (% a.a.)",
@@ -18,8 +18,8 @@
   },
   "savings": {
    "label": "Rendimento mensal da poupança (%)",
-   "value": 0.6424,
-   "date": "2026-12-17"
+   "value": 0.6694,
+   "date": "2026-12-23"
   },
   "usd": {
    "label": "Dólar comercial PTAX — venda (R$)",
