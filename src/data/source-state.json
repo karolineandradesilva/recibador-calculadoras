@@ -43,7 +43,7 @@
       "R$ 4.664,68",
       "R$ 4.729,91"
     ],
-    "checkedAt": "2026-12-15T08:16:47.247Z"
+    "checkedAt": "2026-12-28T21:21:02.006Z"
   },
   "inss": {
     "hash": "28e19f4ab31c53a6",
@@ -61,20 +61,20 @@
       "R$ 8.475,55",
       "R$ 81,05"
     ],
-    "checkedAt": "2026-12-15T08:16:47.631Z"
+    "checkedAt": "2026-12-28T21:21:02.420Z"
   },
   "familyAllowance": {
     "hash": "e3b0c44298fc1c14",
     "sample": [],
-    "checkedAt": "2026-12-15T08:16:47.827Z"
+    "checkedAt": "2026-12-28T21:21:02.827Z"
   },
   "unemployment": {
     "hash": "e3b0c44298fc1c14",
     "sample": [],
-    "checkedAt": "2026-12-15T08:16:48.026Z"
+    "checkedAt": "2026-12-28T21:21:03.042Z"
   },
   "nextYearIrrf": {
     "exists": false,
-    "checkedAt": "2026-12-15T08:16:48.216Z"
+    "checkedAt": "2026-12-28T21:21:03.245Z"
   }
 }
